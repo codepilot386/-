@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# 데이터베이스 (개인 건강정보 포함 - 절대 커밋 금지)
+*.db
+*.sqlite
+*.sqlite3
+
+# 환경변수
+.env
+.env.local
+.env.production
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 분석용 임시 파일
+structure.txt
+repomix-output.xml
